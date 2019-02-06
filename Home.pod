@@ -1,3 +1,5 @@
 Big Welcome
 Welcome to the bcklgtest2 wiki!
 
+L<this is a link to page 2|https://github.com/msmith046/bcklgtest2/wiki/Page-2>
+
